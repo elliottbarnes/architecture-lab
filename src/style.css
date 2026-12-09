@@ -1,10 +1,10 @@
 @import './macintosh-scene.css';
 :root {
-  --paper:#f7f2e8;
+  --paper:var(--eb-paper);
   --white:#fffdf7;
-  --ink:#282621;
-  --muted:#686154;
-  --line:#b9b1a2;
+  --ink:var(--eb-ink);
+  --muted:var(--eb-muted);
+  --line:var(--eb-rule);
   --green:#61b64c;
   --yellow:#f4c541;
   --orange:#ee853a;
@@ -12,7 +12,7 @@
   --purple:#a45bb1;
   --blue:#3397c7;
   --accent:#694182;
-  --mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;
+  --mono:var(--eb-mono);
   --rainbow:linear-gradient(90deg,var(--green) 0% 16.666%,var(--yellow) 16.666% 33.333%,var(--orange) 33.333% 50%,var(--red) 50% 66.666%,var(--purple) 66.666% 83.333%,var(--blue) 83.333% 100%)
 }
 * {
