@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-eb-mode="light">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Explore forty years of Macintosh architecture in 3D. Rotate and take apart the Macintosh 128K, iMac G3, and iMac M4, then follow their signals and experiment.">
@@ -7,21 +7,27 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Inside the Macintosh — Architecture Lab</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./src/style.css"><link rel="stylesheet" href="./src/macintosh-3d.css">
+  <link rel="stylesheet" href="./src/portfolio-system.css">
 </head>
-<body>
+<body class="eb-page">
   <a class="skip-link" href="#explore">Skip to the computer</a>
   <div class="rainbow-rule" aria-hidden="true"></div>
-  <header class="site-header shell">
-    <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">⌘</span><span>architecture<span> / lab</span></span></a>
-    <nav aria-label="Project links"><span class="header-edition">SMALL COMPUTER. BIG IDEAS.</span><a href="https://github.com/elliottbarnes/architecture-lab" target="_blank" rel="noopener">Source ↗</a><a href="https://elliottbarnes.ca/">elliott ↗</a></nav>
+  <header class="eb-mast">
+    <div class="eb-identity">
+      <a href="https://elliottbarnes.ca/#architecture-lab" aria-label="Elliott Barnes portfolio, Architecture Lab project"><span class="eb-mark" aria-hidden="true">EB</span>Portfolio</a>
+      <span class="eb-name">Architecture Lab</span>
+    </div>
+    <nav aria-label="Project links">
+      <a href="https://github.com/elliottbarnes/architecture-lab">Source <span aria-hidden="true">↗</span></a>
+    </nav>
   </header>
   <main class="shell">
     <section class="hero">
-      <div class="hero-copy"><p class="eyebrow">A HANDS-ON FIELD GUIDE · 1984 → 2024</p><h1>Hello, <em>Macintosh.</em></h1><p>Forty years of thinking inside the box.<br>Turn it around. Take it apart. Make it do something.</p><div class="hero-actions"><button class="button primary" id="quick-operate" type="button">Try the machine <span>↗</span></button><button class="text-button" id="quick-pixels" type="button">Or play with pixels →</button></div></div>
+      <div class="hero-copy"><p class="eyebrow">A HANDS-ON FIELD GUIDE · 1984 → 2024</p><h1 class="eb-title">Hello, <em>Macintosh.</em></h1><p>Open the case, follow a signal, or flip a bit in display memory.</p><div class="hero-actions"><button class="button primary" id="quick-operate" type="button">Try the machine <span>↗</span></button><button class="text-button" id="quick-pixels" type="button">Or play with pixels →</button></div></div>
       <div class="hero-specs" aria-label="Macintosh 128K specifications"><p class="spec-intro">THE ORIGINAL MACINTOSH</p><div><span class="spec-dot green"></span><strong>7.83 <small>MHz</small></strong><span>Motorola 68000</span></div><div><span class="spec-dot orange"></span><strong>128 <small>KB</small></strong><span>Shared memory</span></div><div><span class="spec-dot purple"></span><strong>512 × 342</strong><span>Black. White. That's it.</span></div><p class="spec-footnote" id="generation-note">One small box, endlessly curious.</p></div>
     </section>
     <section class="generation-picker" aria-label="Choose a Macintosh generation">
-      <div class="generation-heading"><p class="eyebrow">CHOOSE YOUR COMPUTER</p><span>Same big ideas. Very different machines.</span></div>
+      <div class="generation-heading"><p class="eyebrow">CHOOSE YOUR COMPUTER</p></div>
       <div class="generation-options">
         <button type="button" data-generation="macintosh" aria-pressed="true"><span class="generation-year">1984</span><strong>Macintosh 128K</strong><span>The beginning <span aria-hidden="true">↗</span></span></button>
         <button type="button" data-generation="imac-g3" aria-pressed="false"><span class="generation-year">1998</span><strong>iMac G3</strong><span>Hello (again) <span aria-hidden="true">↗</span></span></button>
