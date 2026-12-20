@@ -10,7 +10,7 @@ test('published entry assets use their actual content hashes to prevent mixed ca
   const html = await readFile(new URL('index.html', output), 'utf8');
   const references = [...html.matchAll(/(?:src|href)="(\.\/(?:src\/[^"?]+|favicon\.svg))\?v=([a-f0-9]{12})"/g)];
   assert.deepEqual(references.map(([, path]) => path).sort(), [
-    './favicon.svg', './src/macintosh-3d.css', './src/main.js', './src/portfolio-system.css', './src/style.css',
+    './favicon.svg', './src/macintosh-3d.css', './src/main.js', './src/portfolio-system.css', './src/stamp.png', './src/style.css',
   ]);
   for (const [, path, version] of references) {
     const contents = await readFile(new URL(path, output));
