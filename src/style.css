@@ -349,7 +349,7 @@ select:disabled {
   border-color:var(--purple)
 }
 .mode-buttons button[aria-pressed=true]>span {
-  background:var(--red);
+  background:#b83d37;
   color:#fff
 }
 .mode-buttons button[data-mode=signals][aria-pressed=true]>span {
@@ -652,7 +652,7 @@ select:disabled {
 }
 .component-rail button>span {
   font:9px var(--mono);
-  color:#8c7c66
+  color:#70614f
 }
 .component-rail button[aria-pressed=true] {
   color:#553867;
